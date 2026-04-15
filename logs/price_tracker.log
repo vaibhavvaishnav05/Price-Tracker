@@ -1,0 +1,564 @@
+2026-04-10 12:52:48 | INFO     | scheduler | Initialising database...
+2026-04-10 12:52:48 | INFO     | database | Database tables created / verified.
+2026-04-10 12:52:48 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-04-10 12:52:48 | INFO     | scheduler | Scheduler started — running every 60 min | Active window: 17:00–02:30 IST
+2026-04-10 12:52:48 | INFO     | scheduler | Outside active window (12:52 IST) — skipping run.
+2026-04-10 12:52:48 | INFO     | apscheduler.scheduler | Added job "Three Ships Price Tracker" to job store "default"
+2026-04-10 12:52:48 | INFO     | apscheduler.scheduler | Scheduler started
+2026-04-11 14:23:05 | WARNING  | scraper | [detox-market] Attempt 1: price=None for firm-believer
+2026-04-11 14:23:06 | WARNING  | scraper | [detox-market] Attempt 1: price=None for jelly-drops
+2026-04-11 14:23:06 | WARNING  | scraper | [amazon] Attempt 1: price=None for jelly-drops
+2026-04-11 14:23:06 | WARNING  | scraper | [amazon] Attempt 1: price=None for firm-believer
+2026-04-11 14:23:07 | WARNING  | scraper | [detox-market] Attempt 1: price=None for brighter-days
+2026-04-11 14:23:08 | WARNING  | scraper | [detox-market] Attempt 1: price=None for purify
+2026-04-11 14:23:08 | WARNING  | scraper | [detox-market] Attempt 1: price=None for skin-hero
+2026-04-11 14:23:18 | WARNING  | scraper | [detox-market] Attempt 2: price=None for brighter-days
+2026-04-11 14:23:19 | WARNING  | scraper | [beauty-heroes] Attempt 1: price=None for firm-believer
+2026-04-11 14:23:19 | WARNING  | scraper | [detox-market] Attempt 2: price=None for firm-believer
+2026-04-11 14:23:20 | WARNING  | scraper | [detox-market] Attempt 2: price=None for jelly-drops
+2026-04-11 14:23:20 | WARNING  | scraper | [detox-market] Attempt 2: price=None for skin-hero
+2026-04-11 14:23:20 | WARNING  | scraper | [beauty-heroes] Attempt 1: price=None for purify
+2026-04-11 14:23:20 | WARNING  | scraper | [beauty-heroes] Attempt 1: price=None for jelly-drops
+2026-04-11 14:23:20 | WARNING  | scraper | [beauty-heroes] Attempt 1: price=None for brighter-days
+2026-04-11 14:23:20 | WARNING  | scraper | [detox-market] Attempt 2: price=None for purify
+2026-04-11 14:23:24 | WARNING  | scraper | [beauty-heroes] Attempt 1: price=None for skin-hero
+2026-04-11 14:23:27 | WARNING  | scraper | Failed to fetch https://www.threeshipsbeauty.com/products/jelly-drops-mushroom-hyaluronic-acid-vitamin-c-serum: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.threeshipsbeauty.com/products/jelly-drops-mushroom-hyaluronic-acid-vitamin-c-serum", waiting until "networkidle"
+
+2026-04-11 14:23:27 | WARNING  | scraper | Failed to fetch https://credobeauty.com/search?q=Jelly+Drops%E2%84%A2+Hyaluronic+Acid+Serum: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://credobeauty.com/search?q=Jelly+Drops%E2%84%A2+Hyaluronic+Acid+Serum", waiting until "networkidle"
+
+2026-04-11 14:23:27 | WARNING  | scraper | [main_site] Attempt 1 error for jelly-drops: Empty HTML response
+2026-04-11 14:23:27 | WARNING  | scraper | Failed to fetch https://credobeauty.com/search?q=SkinHero%E2%84%A2+Bio-Retinol+Serum: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://credobeauty.com/search?q=SkinHero%E2%84%A2+Bio-Retinol+Serum", waiting until "networkidle"
+
+2026-04-11 14:23:27 | WARNING  | scraper | Failed to fetch https://www.amazon.com/s?k=SkinHero%E2%84%A2+Bio-Retinol+Serum&i=beauty: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.amazon.com/s?k=SkinHero%E2%84%A2+Bio-Retinol+Serum&i=beauty", waiting until "networkidle"
+
+2026-04-11 14:23:28 | WARNING  | scraper | Failed to fetch https://www.threeshipsbeauty.com/products/skin-hero-bakuchiol-calendula-bio-retinol-serum: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.threeshipsbeauty.com/products/skin-hero-bakuchiol-calendula-bio-retinol-serum", waiting until "networkidle"
+
+2026-04-11 14:23:28 | WARNING  | scraper | Failed to fetch https://credobeauty.com/search?q=Firm+Believer%E2%84%A2+Neck+%2B+Face+Cream: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://credobeauty.com/search?q=Firm+Believer%E2%84%A2+Neck+%2B+Face+Cream", waiting until "networkidle"
+
+2026-04-11 14:23:28 | WARNING  | scraper | Failed to fetch https://www.threeshipsbeauty.com/products/purify: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.threeshipsbeauty.com/products/purify", waiting until "networkidle"
+
+2026-04-11 14:23:28 | WARNING  | scraper | Failed to fetch https://www.threeshipsbeauty.com/products/brighter-days-red-algae-avocado-biodegradable-eye-mask: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.threeshipsbeauty.com/products/brighter-days-red-algae-avocado-biodegradable-eye-mask", waiting until "networkidle"
+
+2026-04-11 14:23:28 | WARNING  | scraper | Failed to fetch https://www.amazon.com/s?k=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser&i=beauty: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.amazon.com/s?k=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser&i=beauty", waiting until "networkidle"
+
+2026-04-11 14:23:28 | WARNING  | scraper | Failed to fetch https://www.threeshipsbeauty.com/products/firm-believer-goji-stem-cell-pomegranate-smoothing-neck-face-cream: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.threeshipsbeauty.com/products/firm-believer-goji-stem-cell-pomegranate-smoothing-neck-face-cream", waiting until "networkidle"
+
+2026-04-11 14:23:29 | WARNING  | scraper | Failed to fetch https://credobeauty.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://credobeauty.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser", waiting until "networkidle"
+
+2026-04-11 14:23:29 | WARNING  | scraper | Failed to fetch https://credobeauty.com/search?q=Brighter+Days%E2%84%A2+Biodegradable+Eye+Masks: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://credobeauty.com/search?q=Brighter+Days%E2%84%A2+Biodegradable+Eye+Masks", waiting until "networkidle"
+
+2026-04-11 14:23:29 | WARNING  | scraper | Failed to fetch https://www.amazon.com/s?k=Brighter+Days%E2%84%A2+Biodegradable+Eye+Masks&i=beauty: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.amazon.com/s?k=Brighter+Days%E2%84%A2+Biodegradable+Eye+Masks&i=beauty", waiting until "networkidle"
+
+2026-04-11 14:23:29 | WARNING  | scraper | [credo] Attempt 1 error for jelly-drops: Empty HTML response
+2026-04-11 14:23:29 | WARNING  | scraper | [credo] Attempt 1 error for skin-hero: Empty HTML response
+2026-04-11 14:23:29 | WARNING  | scraper | [amazon] Attempt 1 error for skin-hero: Empty HTML response
+2026-04-11 14:23:29 | WARNING  | scraper | [main_site] Attempt 1 error for skin-hero: Empty HTML response
+2026-04-11 14:23:29 | WARNING  | scraper | [credo] Attempt 1 error for firm-believer: Empty HTML response
+2026-04-11 14:23:29 | WARNING  | scraper | [main_site] Attempt 1 error for purify: Empty HTML response
+2026-04-11 14:23:29 | WARNING  | scraper | [main_site] Attempt 1 error for brighter-days: Empty HTML response
+2026-04-11 14:23:29 | WARNING  | scraper | [amazon] Attempt 1 error for purify: Empty HTML response
+2026-04-11 14:23:29 | WARNING  | scraper | [main_site] Attempt 1 error for firm-believer: Empty HTML response
+2026-04-11 14:23:29 | WARNING  | scraper | [credo] Attempt 1 error for purify: Empty HTML response
+2026-04-11 14:23:29 | WARNING  | scraper | [credo] Attempt 1 error for brighter-days: Empty HTML response
+2026-04-11 14:23:29 | WARNING  | scraper | [amazon] Attempt 1 error for brighter-days: Empty HTML response
+2026-04-11 14:23:33 | WARNING  | scraper | [detox-market] Attempt 3: price=None for skin-hero
+2026-04-11 14:23:33 | WARNING  | scraper | [detox-market] Attempt 3: price=None for jelly-drops
+2026-04-11 14:23:34 | WARNING  | scraper | [detox-market] Attempt 3: price=None for brighter-days
+2026-04-11 14:23:35 | WARNING  | scraper | [detox-market] Attempt 3: price=None for firm-believer
+2026-04-11 14:23:36 | WARNING  | scraper | [detox-market] Attempt 3: price=None for purify
+2026-04-11 14:23:39 | WARNING  | scraper | [beauty-heroes] Attempt 2: price=None for skin-hero
+2026-04-11 14:23:40 | WARNING  | scraper | [beauty-heroes] Attempt 2: price=None for brighter-days
+2026-04-11 14:23:41 | WARNING  | scraper | [beauty-heroes] Attempt 2: price=None for firm-believer
+2026-04-11 14:23:41 | WARNING  | scraper | [beauty-heroes] Attempt 2: price=None for purify
+2026-04-11 14:23:42 | WARNING  | scraper | Failed to fetch https://www.amazon.com/s?k=Jelly+Drops%E2%84%A2+Hyaluronic+Acid+Serum&i=beauty: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.amazon.com/s?k=Jelly+Drops%E2%84%A2+Hyaluronic+Acid+Serum&i=beauty", waiting until "networkidle"
+
+2026-04-11 14:23:42 | WARNING  | scraper | Failed to fetch https://www.amazon.com/s?k=Firm+Believer%E2%84%A2+Neck+%2B+Face+Cream&i=beauty: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.amazon.com/s?k=Firm+Believer%E2%84%A2+Neck+%2B+Face+Cream&i=beauty", waiting until "networkidle"
+
+2026-04-11 14:23:42 | WARNING  | scraper | [amazon] Attempt 2 error for jelly-drops: Empty HTML response
+2026-04-11 14:23:42 | WARNING  | scraper | [amazon] Attempt 2 error for firm-believer: Empty HTML response
+2026-04-11 14:23:42 | WARNING  | scraper | [beauty-heroes] Attempt 2: price=None for jelly-drops
+2026-04-11 14:24:02 | WARNING  | scraper | Failed to fetch https://www.threeshipsbeauty.com/products/jelly-drops-mushroom-hyaluronic-acid-vitamin-c-serum: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.threeshipsbeauty.com/products/jelly-drops-mushroom-hyaluronic-acid-vitamin-c-serum", waiting until "networkidle"
+
+2026-04-11 14:24:03 | WARNING  | scraper | [main_site] Attempt 2 error for jelly-drops: Empty HTML response
+2026-04-11 14:24:04 | WARNING  | scraper | Failed to fetch https://credobeauty.com/search?q=Jelly+Drops%E2%84%A2+Hyaluronic+Acid+Serum: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://credobeauty.com/search?q=Jelly+Drops%E2%84%A2+Hyaluronic+Acid+Serum", waiting until "networkidle"
+
+2026-04-11 14:24:05 | WARNING  | scraper | Failed to fetch https://credobeauty.com/search?q=SkinHero%E2%84%A2+Bio-Retinol+Serum: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://credobeauty.com/search?q=SkinHero%E2%84%A2+Bio-Retinol+Serum", waiting until "networkidle"
+
+2026-04-11 14:24:05 | WARNING  | scraper | Failed to fetch https://www.threeshipsbeauty.com/products/skin-hero-bakuchiol-calendula-bio-retinol-serum: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.threeshipsbeauty.com/products/skin-hero-bakuchiol-calendula-bio-retinol-serum", waiting until "networkidle"
+
+2026-04-11 14:24:05 | WARNING  | scraper | Failed to fetch https://www.amazon.com/s?k=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser&i=beauty: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.amazon.com/s?k=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser&i=beauty", waiting until "networkidle"
+
+2026-04-11 14:24:06 | WARNING  | scraper | Failed to fetch https://credobeauty.com/search?q=Firm+Believer%E2%84%A2+Neck+%2B+Face+Cream: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://credobeauty.com/search?q=Firm+Believer%E2%84%A2+Neck+%2B+Face+Cream", waiting until "networkidle"
+
+2026-04-11 14:24:06 | WARNING  | scraper | Failed to fetch https://www.amazon.com/s?k=SkinHero%E2%84%A2+Bio-Retinol+Serum&i=beauty: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.amazon.com/s?k=SkinHero%E2%84%A2+Bio-Retinol+Serum&i=beauty", waiting until "networkidle"
+
+2026-04-11 14:24:06 | WARNING  | scraper | Failed to fetch https://www.threeshipsbeauty.com/products/brighter-days-red-algae-avocado-biodegradable-eye-mask: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.threeshipsbeauty.com/products/brighter-days-red-algae-avocado-biodegradable-eye-mask", waiting until "networkidle"
+
+2026-04-11 14:24:06 | WARNING  | scraper | Failed to fetch https://www.amazon.com/s?k=Brighter+Days%E2%84%A2+Biodegradable+Eye+Masks&i=beauty: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.amazon.com/s?k=Brighter+Days%E2%84%A2+Biodegradable+Eye+Masks&i=beauty", waiting until "networkidle"
+
+2026-04-11 14:24:06 | WARNING  | scraper | Failed to fetch https://credobeauty.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://credobeauty.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser", waiting until "networkidle"
+
+2026-04-11 14:24:06 | WARNING  | scraper | Failed to fetch https://www.threeshipsbeauty.com/products/firm-believer-goji-stem-cell-pomegranate-smoothing-neck-face-cream: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.threeshipsbeauty.com/products/firm-believer-goji-stem-cell-pomegranate-smoothing-neck-face-cream", waiting until "networkidle"
+
+2026-04-11 14:24:06 | WARNING  | scraper | Failed to fetch https://www.threeshipsbeauty.com/products/purify: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.threeshipsbeauty.com/products/purify", waiting until "networkidle"
+
+2026-04-11 14:24:07 | WARNING  | scraper | Failed to fetch https://credobeauty.com/search?q=Brighter+Days%E2%84%A2+Biodegradable+Eye+Masks: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://credobeauty.com/search?q=Brighter+Days%E2%84%A2+Biodegradable+Eye+Masks", waiting until "networkidle"
+
+2026-04-11 14:24:07 | WARNING  | scraper | [credo] Attempt 2 error for jelly-drops: Empty HTML response
+2026-04-11 14:24:07 | WARNING  | scraper | [credo] Attempt 2 error for skin-hero: Empty HTML response
+2026-04-11 14:24:07 | WARNING  | scraper | [main_site] Attempt 2 error for skin-hero: Empty HTML response
+2026-04-11 14:24:07 | WARNING  | scraper | [amazon] Attempt 2 error for purify: Empty HTML response
+2026-04-11 14:24:07 | WARNING  | scraper | [credo] Attempt 2 error for firm-believer: Empty HTML response
+2026-04-11 14:24:07 | WARNING  | scraper | [amazon] Attempt 2 error for skin-hero: Empty HTML response
+2026-04-11 14:24:07 | WARNING  | scraper | [main_site] Attempt 2 error for brighter-days: Empty HTML response
+2026-04-11 14:24:07 | WARNING  | scraper | [amazon] Attempt 2 error for brighter-days: Empty HTML response
+2026-04-11 14:24:07 | WARNING  | scraper | [credo] Attempt 2 error for purify: Empty HTML response
+2026-04-11 14:24:07 | WARNING  | scraper | [main_site] Attempt 2 error for firm-believer: Empty HTML response
+2026-04-11 14:24:07 | WARNING  | scraper | [main_site] Attempt 2 error for purify: Empty HTML response
+2026-04-11 14:24:07 | WARNING  | scraper | [credo] Attempt 2 error for brighter-days: Empty HTML response
+2026-04-11 14:24:10 | WARNING  | scraper | [amazon] Attempt 3: price=None for jelly-drops
+2026-04-11 14:24:10 | WARNING  | scraper | [amazon] Attempt 3: price=None for firm-believer
+2026-04-11 14:24:13 | WARNING  | scraper | [beauty-heroes] Attempt 3: price=None for skin-hero
+2026-04-11 14:24:14 | WARNING  | scraper | [beauty-heroes] Attempt 3: price=None for brighter-days
+2026-04-11 14:24:14 | WARNING  | scraper | [beauty-heroes] Attempt 3: price=None for purify
+2026-04-11 14:24:14 | WARNING  | scraper | [beauty-heroes] Attempt 3: price=None for jelly-drops
+2026-04-11 14:24:15 | WARNING  | scraper | [beauty-heroes] Attempt 3: price=None for firm-believer
+2026-04-11 14:24:24 | WARNING  | scraper | [amazon] Attempt 3: price=None for brighter-days
+2026-04-11 14:24:44 | WARNING  | scraper | Failed to fetch https://www.threeshipsbeauty.com/products/jelly-drops-mushroom-hyaluronic-acid-vitamin-c-serum: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.threeshipsbeauty.com/products/jelly-drops-mushroom-hyaluronic-acid-vitamin-c-serum", waiting until "networkidle"
+
+2026-04-11 14:24:44 | WARNING  | scraper | [main_site] Attempt 3 error for jelly-drops: Empty HTML response
+2026-04-11 14:24:47 | WARNING  | scraper | Failed to fetch https://credobeauty.com/search?q=Jelly+Drops%E2%84%A2+Hyaluronic+Acid+Serum: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://credobeauty.com/search?q=Jelly+Drops%E2%84%A2+Hyaluronic+Acid+Serum", waiting until "networkidle"
+
+2026-04-11 14:24:47 | WARNING  | scraper | Failed to fetch https://credobeauty.com/search?q=SkinHero%E2%84%A2+Bio-Retinol+Serum: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://credobeauty.com/search?q=SkinHero%E2%84%A2+Bio-Retinol+Serum", waiting until "networkidle"
+
+2026-04-11 14:24:47 | WARNING  | scraper | [credo] Attempt 3 error for jelly-drops: Empty HTML response
+2026-04-11 14:24:47 | WARNING  | scraper | [credo] Attempt 3 error for skin-hero: Empty HTML response
+2026-04-11 14:24:48 | WARNING  | scraper | Failed to fetch https://www.threeshipsbeauty.com/products/skin-hero-bakuchiol-calendula-bio-retinol-serum: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.threeshipsbeauty.com/products/skin-hero-bakuchiol-calendula-bio-retinol-serum", waiting until "networkidle"
+
+2026-04-11 14:24:48 | WARNING  | scraper | [main_site] Attempt 3 error for skin-hero: Empty HTML response
+2026-04-11 14:24:48 | WARNING  | scraper | Failed to fetch https://www.amazon.com/s?k=SkinHero%E2%84%A2+Bio-Retinol+Serum&i=beauty: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.amazon.com/s?k=SkinHero%E2%84%A2+Bio-Retinol+Serum&i=beauty", waiting until "networkidle"
+
+2026-04-11 14:24:48 | WARNING  | scraper | Failed to fetch https://credobeauty.com/search?q=Firm+Believer%E2%84%A2+Neck+%2B+Face+Cream: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://credobeauty.com/search?q=Firm+Believer%E2%84%A2+Neck+%2B+Face+Cream", waiting until "networkidle"
+
+2026-04-11 14:24:48 | WARNING  | scraper | Failed to fetch https://www.amazon.com/s?k=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser&i=beauty: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.amazon.com/s?k=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser&i=beauty", waiting until "networkidle"
+
+2026-04-11 14:24:48 | WARNING  | scraper | Failed to fetch https://www.threeshipsbeauty.com/products/brighter-days-red-algae-avocado-biodegradable-eye-mask: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.threeshipsbeauty.com/products/brighter-days-red-algae-avocado-biodegradable-eye-mask", waiting until "networkidle"
+
+2026-04-11 14:24:48 | WARNING  | scraper | Failed to fetch https://credobeauty.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://credobeauty.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser", waiting until "networkidle"
+
+2026-04-11 14:24:49 | WARNING  | scraper | Failed to fetch https://www.threeshipsbeauty.com/products/purify: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.threeshipsbeauty.com/products/purify", waiting until "networkidle"
+
+2026-04-11 14:24:49 | WARNING  | scraper | Failed to fetch https://credobeauty.com/search?q=Brighter+Days%E2%84%A2+Biodegradable+Eye+Masks: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://credobeauty.com/search?q=Brighter+Days%E2%84%A2+Biodegradable+Eye+Masks", waiting until "networkidle"
+
+2026-04-11 14:24:49 | WARNING  | scraper | Failed to fetch https://www.threeshipsbeauty.com/products/firm-believer-goji-stem-cell-pomegranate-smoothing-neck-face-cream: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.threeshipsbeauty.com/products/firm-believer-goji-stem-cell-pomegranate-smoothing-neck-face-cream", waiting until "networkidle"
+
+2026-04-11 14:24:49 | WARNING  | scraper | [amazon] Attempt 3 error for skin-hero: Empty HTML response
+2026-04-11 14:24:49 | WARNING  | scraper | [credo] Attempt 3 error for firm-believer: Empty HTML response
+2026-04-11 14:24:49 | WARNING  | scraper | [amazon] Attempt 3 error for purify: Empty HTML response
+2026-04-11 14:24:49 | WARNING  | scraper | [main_site] Attempt 3 error for brighter-days: Empty HTML response
+2026-04-11 14:24:49 | WARNING  | scraper | [credo] Attempt 3 error for purify: Empty HTML response
+2026-04-11 14:24:49 | WARNING  | scraper | [main_site] Attempt 3 error for purify: Empty HTML response
+2026-04-11 14:24:49 | WARNING  | scraper | [credo] Attempt 3 error for brighter-days: Empty HTML response
+2026-04-11 14:24:49 | WARNING  | scraper | [main_site] Attempt 3 error for firm-believer: Empty HTML response
+2026-04-11 19:13:35 | INFO     | scraper | --- Scraping: Jelly Drops™ Hyaluronic Acid Serum ---
+2026-04-11 19:13:37 | INFO     | scraper | HTTP fetch OK: https://www.threeshipsbeauty.com/products/jelly-drops-mushroom-hyaluronic-acid-vitamin-c-serum
+2026-04-11 19:13:37 | WARNING  | scraper | [main_site] Attempt 1: price=None for jelly-drops
+2026-04-11 19:13:37 | WARNING  | scraper | HTTP fetch got status 403 for https://credobeauty.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:13:39 | WARNING  | scraper | HTTP fetch got status 404 for https://www.detoxmarket.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:13:41 | WARNING  | scraper | HTTP fetch got status 404 for https://beauty-heroes.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:13:42 | INFO     | scraper | HTTP fetch OK: https://www.threeshipsbeauty.com/products/jelly-drops-mushroom-hyaluronic-acid-vitamin-c-serum
+2026-04-11 19:13:43 | WARNING  | scraper | [main_site] Attempt 2: price=None for jelly-drops
+2026-04-11 19:13:47 | WARNING  | scraper | Playwright got short HTML (139 chars) for https://www.detoxmarket.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:13:47 | WARNING  | scraper | [detox-market] Attempt 1 error for jelly-drops: Empty HTML response
+2026-04-11 19:13:49 | INFO     | scraper | Playwright fetch OK: https://beauty-heroes.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:13:50 | WARNING  | scraper | [beauty-heroes] Attempt 1: price=None for jelly-drops
+2026-04-11 19:13:54 | WARNING  | scraper | HTTP fetch got status 404 for https://www.detoxmarket.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:13:55 | INFO     | scraper | HTTP fetch OK: https://www.threeshipsbeauty.com/products/jelly-drops-mushroom-hyaluronic-acid-vitamin-c-serum
+2026-04-11 19:13:56 | WARNING  | scraper | [main_site] Attempt 3: price=None for jelly-drops
+2026-04-11 19:13:58 | WARNING  | scraper | HTTP fetch got status 404 for https://beauty-heroes.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:13:59 | INFO     | scraper | Playwright fetch OK: https://credobeauty.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:14:01 | WARNING  | scraper | [credo] Attempt 1: price=None for jelly-drops
+2026-04-11 19:14:04 | WARNING  | scraper | Playwright got short HTML (139 chars) for https://www.detoxmarket.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:14:04 | WARNING  | scraper | [detox-market] Attempt 2 error for jelly-drops: Empty HTML response
+2026-04-11 19:14:04 | INFO     | scraper | Playwright fetch OK: https://beauty-heroes.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:14:04 | WARNING  | scraper | [beauty-heroes] Attempt 2: price=None for jelly-drops
+2026-04-11 19:14:06 | WARNING  | scraper | HTTP fetch got status 403 for https://credobeauty.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:14:15 | WARNING  | scraper | HTTP fetch got status 404 for https://www.detoxmarket.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:14:18 | WARNING  | scraper | HTTP fetch got status 404 for https://beauty-heroes.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:14:19 | INFO     | scraper | Playwright fetch OK: https://credobeauty.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:14:21 | WARNING  | scraper | [credo] Attempt 2: price=None for jelly-drops
+2026-04-11 19:14:26 | WARNING  | scraper | Playwright got short HTML (139 chars) for https://www.detoxmarket.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:14:26 | WARNING  | scraper | [detox-market] Attempt 3 error for jelly-drops: Empty HTML response
+2026-04-11 19:14:26 | INFO     | scraper | Playwright fetch OK: https://beauty-heroes.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:14:27 | WARNING  | scraper | [beauty-heroes] Attempt 3: price=None for jelly-drops
+2026-04-11 19:14:32 | WARNING  | scraper | HTTP fetch got status 403 for https://credobeauty.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:14:43 | INFO     | scraper | Playwright fetch OK: https://credobeauty.com/search?q=Jelly+Drops+three+ships
+2026-04-11 19:14:45 | WARNING  | scraper | [credo] Attempt 3: price=None for jelly-drops
+2026-04-11 19:15:08 | INFO     | scraper | --- Scraping: SkinHero™ Bio-Retinol Serum ---
+2026-04-11 19:15:09 | INFO     | scraper | HTTP fetch OK: https://www.threeshipsbeauty.com/products/skin-hero-bakuchiol-calendula-bio-retinol-serum
+2026-04-11 19:15:09 | INFO     | scraper | [main_site] skin-hero = $40.00
+2026-04-11 19:15:09 | WARNING  | scraper | HTTP fetch got status 403 for https://credobeauty.com/search?q=SkinHero+three+ships
+2026-04-11 19:15:11 | WARNING  | scraper | HTTP fetch got status 404 for https://www.detoxmarket.com/search?q=SkinHero+three+ships
+2026-04-11 19:15:16 | WARNING  | scraper | HTTP fetch got status 404 for https://beauty-heroes.com/search?q=SkinHero+three+ships
+2026-04-11 19:15:22 | WARNING  | scraper | Playwright got short HTML (139 chars) for https://www.detoxmarket.com/search?q=SkinHero+three+ships
+2026-04-11 19:15:22 | WARNING  | scraper | [detox-market] Attempt 1 error for skin-hero: Empty HTML response
+2026-04-11 19:15:24 | INFO     | scraper | Playwright fetch OK: https://beauty-heroes.com/search?q=SkinHero+three+ships
+2026-04-11 19:15:24 | WARNING  | scraper | [beauty-heroes] Attempt 1: price=None for skin-hero
+2026-04-11 19:15:28 | WARNING  | scraper | HTTP fetch got status 404 for https://www.detoxmarket.com/search?q=SkinHero+three+ships
+2026-04-11 19:15:33 | WARNING  | scraper | HTTP fetch got status 404 for https://beauty-heroes.com/search?q=SkinHero+three+ships
+2026-04-11 19:15:33 | INFO     | scraper | Playwright fetch OK: https://credobeauty.com/search?q=SkinHero+three+ships
+2026-04-11 19:15:35 | WARNING  | scraper | [credo] Attempt 1: price=None for skin-hero
+2026-04-11 19:15:35 | WARNING  | scraper | Playwright got short HTML (139 chars) for https://www.detoxmarket.com/search?q=SkinHero+three+ships
+2026-04-11 19:15:35 | WARNING  | scraper | [detox-market] Attempt 2 error for skin-hero: Empty HTML response
+2026-04-11 19:15:39 | INFO     | scraper | Playwright fetch OK: https://beauty-heroes.com/search?q=SkinHero+three+ships
+2026-04-11 19:15:40 | WARNING  | scraper | [beauty-heroes] Attempt 2: price=None for skin-hero
+2026-04-11 19:15:41 | WARNING  | scraper | HTTP fetch got status 403 for https://credobeauty.com/search?q=SkinHero+three+ships
+2026-04-11 19:15:48 | WARNING  | scraper | HTTP fetch got status 404 for https://www.detoxmarket.com/search?q=SkinHero+three+ships
+2026-04-11 19:15:48 | INFO     | scraper | Playwright fetch OK: https://credobeauty.com/search?q=SkinHero+three+ships
+2026-04-11 19:15:50 | WARNING  | scraper | [credo] Attempt 2: price=None for skin-hero
+2026-04-11 19:15:55 | WARNING  | scraper | HTTP fetch got status 404 for https://beauty-heroes.com/search?q=SkinHero+three+ships
+2026-04-11 19:15:58 | WARNING  | scraper | Playwright got short HTML (139 chars) for https://www.detoxmarket.com/search?q=SkinHero+three+ships
+2026-04-11 19:15:58 | WARNING  | scraper | [detox-market] Attempt 3 error for skin-hero: Empty HTML response
+2026-04-11 19:16:01 | WARNING  | scraper | HTTP fetch got status 403 for https://credobeauty.com/search?q=SkinHero+three+ships
+2026-04-11 19:16:04 | INFO     | scraper | Playwright fetch OK: https://beauty-heroes.com/search?q=SkinHero+three+ships
+2026-04-11 19:16:04 | WARNING  | scraper | [beauty-heroes] Attempt 3: price=None for skin-hero
+2026-04-11 19:16:14 | INFO     | scraper | Playwright fetch OK: https://credobeauty.com/search?q=SkinHero+three+ships
+2026-04-11 19:16:15 | WARNING  | scraper | [credo] Attempt 3: price=None for skin-hero
+2026-04-11 19:16:37 | INFO     | scraper | --- Scraping: Firm Believer™ Neck + Face Cream ---
+2026-04-11 19:16:39 | INFO     | scraper | HTTP fetch OK: https://www.threeshipsbeauty.com/products/firm-believer-goji-stem-cell-pomegranate-smoothing-neck-face-cream
+2026-04-11 19:16:39 | INFO     | scraper | [main_site] firm-believer = $42.00
+2026-04-11 19:16:41 | WARNING  | scraper | HTTP fetch got status 403 for https://credobeauty.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:16:42 | WARNING  | scraper | HTTP fetch got status 404 for https://www.detoxmarket.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:16:47 | WARNING  | scraper | HTTP fetch got status 404 for https://beauty-heroes.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:16:51 | WARNING  | scraper | Playwright got short HTML (139 chars) for https://www.detoxmarket.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:16:52 | WARNING  | scraper | [detox-market] Attempt 1 error for firm-believer: Empty HTML response
+2026-04-11 19:16:53 | INFO     | scraper | Playwright fetch OK: https://beauty-heroes.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:16:54 | WARNING  | scraper | [beauty-heroes] Attempt 1: price=None for firm-believer
+2026-04-11 19:16:58 | WARNING  | scraper | HTTP fetch got status 404 for https://www.detoxmarket.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:17:02 | WARNING  | scraper | HTTP fetch got status 404 for https://beauty-heroes.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:17:02 | INFO     | scraper | Playwright fetch OK: https://credobeauty.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:17:04 | WARNING  | scraper | [credo] Attempt 1: price=None for firm-believer
+2026-04-11 19:17:07 | WARNING  | scraper | Playwright got short HTML (139 chars) for https://www.detoxmarket.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:17:07 | WARNING  | scraper | [detox-market] Attempt 2 error for firm-believer: Empty HTML response
+2026-04-11 19:17:07 | INFO     | scraper | Playwright fetch OK: https://beauty-heroes.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:17:08 | WARNING  | scraper | [beauty-heroes] Attempt 2: price=None for firm-believer
+2026-04-11 19:17:10 | WARNING  | scraper | HTTP fetch got status 403 for https://credobeauty.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:17:19 | WARNING  | scraper | HTTP fetch got status 404 for https://www.detoxmarket.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:17:23 | WARNING  | scraper | HTTP fetch got status 404 for https://beauty-heroes.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:17:23 | INFO     | scraper | Playwright fetch OK: https://credobeauty.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:17:24 | WARNING  | scraper | [credo] Attempt 2: price=None for firm-believer
+2026-04-11 19:17:28 | WARNING  | scraper | Playwright got short HTML (139 chars) for https://www.detoxmarket.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:17:29 | WARNING  | scraper | [detox-market] Attempt 3 error for firm-believer: Empty HTML response
+2026-04-11 19:17:31 | INFO     | scraper | Playwright fetch OK: https://beauty-heroes.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:17:31 | WARNING  | scraper | [beauty-heroes] Attempt 3: price=None for firm-believer
+2026-04-11 19:17:36 | WARNING  | scraper | HTTP fetch got status 403 for https://credobeauty.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:17:46 | INFO     | scraper | Playwright fetch OK: https://credobeauty.com/search?q=Firm+Believer+three+ships
+2026-04-11 19:17:48 | WARNING  | scraper | [credo] Attempt 3: price=None for firm-believer
+2026-04-11 19:18:10 | INFO     | scraper | --- Scraping: Purify Aloe + Amino Acid Gel Cleanser ---
+2026-04-11 19:18:12 | INFO     | scraper | HTTP fetch OK: https://www.threeshipsbeauty.com/products/purify
+2026-04-11 19:18:12 | INFO     | scraper | [main_site] purify = $24.00
+2026-04-11 19:18:14 | WARNING  | scraper | HTTP fetch got status 403 for https://credobeauty.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:18:15 | WARNING  | scraper | HTTP fetch got status 404 for https://www.detoxmarket.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:18:20 | WARNING  | scraper | HTTP fetch got status 404 for https://beauty-heroes.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:18:25 | WARNING  | scraper | Playwright got short HTML (139 chars) for https://www.detoxmarket.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:18:25 | WARNING  | scraper | [detox-market] Attempt 1 error for purify: Empty HTML response
+2026-04-11 19:18:26 | INFO     | scraper | Playwright fetch OK: https://beauty-heroes.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:18:27 | WARNING  | scraper | [beauty-heroes] Attempt 1: price=None for purify
+2026-04-11 19:18:32 | WARNING  | scraper | HTTP fetch got status 404 for https://www.detoxmarket.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:18:35 | WARNING  | scraper | HTTP fetch got status 404 for https://beauty-heroes.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:18:35 | INFO     | scraper | Playwright fetch OK: https://credobeauty.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:18:37 | WARNING  | scraper | [credo] Attempt 1: price=None for purify
+2026-04-11 19:18:41 | WARNING  | scraper | Playwright got short HTML (139 chars) for https://www.detoxmarket.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:18:41 | WARNING  | scraper | [detox-market] Attempt 2 error for purify: Empty HTML response
+2026-04-11 19:18:43 | WARNING  | scraper | HTTP fetch got status 403 for https://credobeauty.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:18:43 | INFO     | scraper | Playwright fetch OK: https://beauty-heroes.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:18:44 | WARNING  | scraper | [beauty-heroes] Attempt 2: price=None for purify
+2026-04-11 19:18:53 | WARNING  | scraper | HTTP fetch got status 404 for https://www.detoxmarket.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:18:53 | INFO     | scraper | Playwright fetch OK: https://credobeauty.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:18:55 | WARNING  | scraper | [credo] Attempt 2: price=None for purify
+2026-04-11 19:19:00 | WARNING  | scraper | HTTP fetch got status 404 for https://beauty-heroes.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:19:02 | WARNING  | scraper | Playwright got short HTML (139 chars) for https://www.detoxmarket.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:19:02 | WARNING  | scraper | [detox-market] Attempt 3 error for purify: Empty HTML response
+2026-04-11 19:19:06 | WARNING  | scraper | HTTP fetch got status 403 for https://credobeauty.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:19:06 | INFO     | scraper | Playwright fetch OK: https://beauty-heroes.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:19:07 | WARNING  | scraper | [beauty-heroes] Attempt 3: price=None for purify
+2026-04-11 19:19:18 | INFO     | scraper | Playwright fetch OK: https://credobeauty.com/search?q=Purify+Aloe+%2B+Amino+Acid+Gel+Cleanser+three+ships
+2026-04-11 19:19:20 | WARNING  | scraper | [credo] Attempt 3: price=None for purify
+2026-04-11 19:19:44 | INFO     | scraper | --- Scraping: Brighter Days™ Biodegradable Eye Masks ---
+2026-04-11 19:19:45 | INFO     | scraper | HTTP fetch OK: https://www.threeshipsbeauty.com/products/brighter-days-red-algae-avocado-biodegradable-eye-mask
+2026-04-11 19:19:45 | INFO     | scraper | [main_site] brighter-days = $26.00
+2026-04-11 19:19:46 | WARNING  | scraper | HTTP fetch got status 403 for https://credobeauty.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:19:47 | WARNING  | scraper | HTTP fetch got status 404 for https://www.detoxmarket.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:19:52 | WARNING  | scraper | HTTP fetch got status 404 for https://beauty-heroes.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:19:57 | WARNING  | scraper | Playwright got short HTML (139 chars) for https://www.detoxmarket.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:19:57 | WARNING  | scraper | [detox-market] Attempt 1 error for brighter-days: Empty HTML response
+2026-04-11 19:19:58 | INFO     | scraper | Playwright fetch OK: https://beauty-heroes.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:19:58 | WARNING  | scraper | [beauty-heroes] Attempt 1: price=None for brighter-days
+2026-04-11 19:20:03 | WARNING  | scraper | HTTP fetch got status 404 for https://www.detoxmarket.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:20:06 | WARNING  | scraper | HTTP fetch got status 404 for https://beauty-heroes.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:20:06 | INFO     | scraper | Playwright fetch OK: https://credobeauty.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:20:08 | WARNING  | scraper | [credo] Attempt 1: price=None for brighter-days
+2026-04-11 19:20:11 | WARNING  | scraper | Playwright got short HTML (139 chars) for https://www.detoxmarket.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:20:11 | WARNING  | scraper | [detox-market] Attempt 2 error for brighter-days: Empty HTML response
+2026-04-11 19:20:13 | WARNING  | scraper | HTTP fetch got status 403 for https://credobeauty.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:20:14 | INFO     | scraper | Playwright fetch OK: https://beauty-heroes.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:20:14 | WARNING  | scraper | [beauty-heroes] Attempt 2: price=None for brighter-days
+2026-04-11 19:20:22 | WARNING  | scraper | HTTP fetch got status 404 for https://www.detoxmarket.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:20:28 | WARNING  | scraper | HTTP fetch got status 404 for https://beauty-heroes.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:20:28 | WARNING  | scraper | Playwright got short HTML (139 chars) for https://www.detoxmarket.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:20:28 | WARNING  | scraper | [detox-market] Attempt 3 error for brighter-days: Empty HTML response
+2026-04-11 19:20:28 | INFO     | scraper | Playwright fetch OK: https://credobeauty.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:20:29 | WARNING  | scraper | [credo] Attempt 2: price=None for brighter-days
+2026-04-11 19:20:33 | INFO     | scraper | Playwright fetch OK: https://beauty-heroes.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:20:34 | WARNING  | scraper | [beauty-heroes] Attempt 3: price=None for brighter-days
+2026-04-11 19:20:39 | WARNING  | scraper | HTTP fetch got status 403 for https://credobeauty.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:20:46 | INFO     | scraper | Playwright fetch OK: https://credobeauty.com/search?q=Brighter+Days+three+ships
+2026-04-11 19:20:47 | WARNING  | scraper | [credo] Attempt 3: price=None for brighter-days
+2026-04-12 09:57:38 | INFO     | scraper | --- Scraping: Jelly Drops™ Hyaluronic Acid Serum ---
+2026-04-12 09:57:39 | INFO     | scraper | [main_site] jelly-drops = $38.00
+2026-04-12 09:57:40 | WARNING  | scraper | JSON API 404 for https://www.thedetoxmarket.com/products/jelly-drops-mushroom-hyaluronic-acid-serum.json
+2026-04-12 09:57:40 | WARNING  | scraper | [detox-market] Attempt 1: no price for jelly-drops
+2026-04-12 09:57:41 | WARNING  | scraper | JSON API 404 for https://shop.beauty-heroes.com/products/jelly-drops-mushroom-hyaluronic-acid-vitamin-c-serum.json
+2026-04-12 09:57:41 | WARNING  | scraper | [beauty-heroes] Attempt 1: no price for jelly-drops
+2026-04-12 09:57:46 | WARNING  | scraper | JSON API 404 for https://www.thedetoxmarket.com/products/jelly-drops-mushroom-hyaluronic-acid-serum.json
+2026-04-12 09:57:46 | WARNING  | scraper | [detox-market] Attempt 2: no price for jelly-drops
+2026-04-12 09:57:48 | WARNING  | scraper | JSON API 404 for https://shop.beauty-heroes.com/products/jelly-drops-mushroom-hyaluronic-acid-vitamin-c-serum.json
+2026-04-12 09:57:48 | WARNING  | scraper | [beauty-heroes] Attempt 2: no price for jelly-drops
+2026-04-12 09:57:51 | WARNING  | scraper | [credo] Attempt 1: no price for jelly-drops
+2026-04-12 09:57:57 | WARNING  | scraper | JSON API 404 for https://www.thedetoxmarket.com/products/jelly-drops-mushroom-hyaluronic-acid-serum.json
+2026-04-12 09:57:57 | WARNING  | scraper | [detox-market] Attempt 3: no price for jelly-drops
+2026-04-12 09:57:58 | WARNING  | scraper | JSON API 404 for https://shop.beauty-heroes.com/products/jelly-drops-mushroom-hyaluronic-acid-vitamin-c-serum.json
+2026-04-12 09:57:58 | WARNING  | scraper | [beauty-heroes] Attempt 3: no price for jelly-drops
+2026-04-12 09:58:04 | WARNING  | scraper | [credo] Attempt 2: no price for jelly-drops
+2026-04-12 09:58:21 | WARNING  | scraper | [credo] Attempt 3: no price for jelly-drops
+2026-04-12 09:58:38 | INFO     | scraper | --- Scraping: SkinHero™ Bio-Retinol Serum ---
+2026-04-12 09:58:39 | INFO     | scraper | [main_site] skin-hero = $40.00
+2026-04-12 09:58:40 | WARNING  | scraper | JSON API 404 for https://www.thedetoxmarket.com/products/skin-hero-calendula-2-bakuchiol-bio-retinol-serum.json
+2026-04-12 09:58:40 | WARNING  | scraper | [detox-market] Attempt 1: no price for skin-hero
+2026-04-12 09:58:40 | WARNING  | scraper | JSON API 404 for https://shop.beauty-heroes.com/products/skin-hero-calendula-2-bakuchiol-bio-retinol-serum.json
+2026-04-12 09:58:40 | WARNING  | scraper | [beauty-heroes] Attempt 1: no price for skin-hero
+2026-04-12 09:58:45 | WARNING  | scraper | JSON API 404 for https://www.thedetoxmarket.com/products/skin-hero-calendula-2-bakuchiol-bio-retinol-serum.json
+2026-04-12 09:58:45 | WARNING  | scraper | [detox-market] Attempt 2: no price for skin-hero
+2026-04-12 09:58:47 | WARNING  | scraper | JSON API 404 for https://shop.beauty-heroes.com/products/skin-hero-calendula-2-bakuchiol-bio-retinol-serum.json
+2026-04-12 09:58:47 | WARNING  | scraper | [beauty-heroes] Attempt 2: no price for skin-hero
+2026-04-12 09:58:48 | WARNING  | scraper | [credo] Attempt 1: no price for skin-hero
+2026-04-12 09:58:57 | WARNING  | scraper | JSON API 404 for https://www.thedetoxmarket.com/products/skin-hero-calendula-2-bakuchiol-bio-retinol-serum.json
+2026-04-12 09:58:57 | WARNING  | scraper | [detox-market] Attempt 3: no price for skin-hero
+2026-04-12 09:58:58 | WARNING  | scraper | JSON API 404 for https://shop.beauty-heroes.com/products/skin-hero-calendula-2-bakuchiol-bio-retinol-serum.json
+2026-04-12 09:58:58 | WARNING  | scraper | [beauty-heroes] Attempt 3: no price for skin-hero
+2026-04-12 09:59:03 | WARNING  | scraper | [credo] Attempt 2: no price for skin-hero
+2026-04-12 09:59:22 | WARNING  | scraper | [credo] Attempt 3: no price for skin-hero
+2026-04-12 09:59:40 | INFO     | scraper | --- Scraping: Firm Believer™ Neck + Face Cream ---
+2026-04-12 09:59:41 | INFO     | scraper | [main_site] firm-believer = $42.00
+2026-04-12 09:59:41 | WARNING  | scraper | JSON API 404 for https://www.thedetoxmarket.com/products/firm-believer-goji-stem-cell-pomegranate-smoothing-neck-face-cream.json
+2026-04-12 09:59:41 | WARNING  | scraper | [detox-market] Attempt 1: no price for firm-believer
+2026-04-12 09:59:42 | WARNING  | scraper | JSON API 404 for https://shop.beauty-heroes.com/products/firm-believer-goji-stem-cell-pomegranate-smoothing-neck-face-cream.json
+2026-04-12 09:59:42 | WARNING  | scraper | [beauty-heroes] Attempt 1: no price for firm-believer
+2026-04-12 09:59:47 | WARNING  | scraper | JSON API 404 for https://www.thedetoxmarket.com/products/firm-believer-goji-stem-cell-pomegranate-smoothing-neck-face-cream.json
+2026-04-12 09:59:47 | WARNING  | scraper | [detox-market] Attempt 2: no price for firm-believer
+2026-04-12 09:59:49 | WARNING  | scraper | JSON API 404 for https://shop.beauty-heroes.com/products/firm-believer-goji-stem-cell-pomegranate-smoothing-neck-face-cream.json
+2026-04-12 09:59:49 | WARNING  | scraper | [beauty-heroes] Attempt 2: no price for firm-believer
+2026-04-12 09:59:52 | WARNING  | scraper | [credo] Attempt 1: no price for firm-believer
+2026-04-12 09:59:59 | WARNING  | scraper | JSON API 404 for https://www.thedetoxmarket.com/products/firm-believer-goji-stem-cell-pomegranate-smoothing-neck-face-cream.json
+2026-04-12 09:59:59 | WARNING  | scraper | [detox-market] Attempt 3: no price for firm-believer
+2026-04-12 10:00:00 | WARNING  | scraper | JSON API 404 for https://shop.beauty-heroes.com/products/firm-believer-goji-stem-cell-pomegranate-smoothing-neck-face-cream.json
+2026-04-12 10:00:00 | WARNING  | scraper | [beauty-heroes] Attempt 3: no price for firm-believer
+2026-04-12 10:00:08 | WARNING  | scraper | [credo] Attempt 2: no price for firm-believer
+2026-04-12 10:00:27 | WARNING  | scraper | [credo] Attempt 3: no price for firm-believer
+2026-04-12 10:00:43 | INFO     | scraper | --- Scraping: Purify Aloe + Amino Acid Gel Cleanser ---
+2026-04-12 10:00:44 | INFO     | scraper | [main_site] purify = $24.00
+2026-04-12 10:00:45 | INFO     | scraper | [detox-market] purify = $27.00
+2026-04-12 10:00:45 | INFO     | scraper | [beauty-heroes] purify = $24.00
+2026-04-12 10:00:53 | INFO     | scraper | [credo] purify = $24.00
+2026-04-12 10:00:56 | INFO     | scraper | --- Scraping: Brighter Days™ Biodegradable Eye Masks ---
+2026-04-12 10:00:57 | INFO     | scraper | [main_site] brighter-days = $26.00
+2026-04-12 10:00:58 | WARNING  | scraper | JSON API 404 for https://www.thedetoxmarket.com/products/brighter-days-red-algae-avocado-biodegradable-eye-mask.json
+2026-04-12 10:00:58 | WARNING  | scraper | [detox-market] Attempt 1: no price for brighter-days
+2026-04-12 10:01:00 | WARNING  | scraper | JSON API 404 for https://shop.beauty-heroes.com/products/brighter-days-red-algae-avocado-biodegradable-eye-masks.json
+2026-04-12 10:01:00 | WARNING  | scraper | [beauty-heroes] Attempt 1: no price for brighter-days
+2026-04-12 10:01:05 | WARNING  | scraper | JSON API 404 for https://www.thedetoxmarket.com/products/brighter-days-red-algae-avocado-biodegradable-eye-mask.json
+2026-04-12 10:01:05 | WARNING  | scraper | [detox-market] Attempt 2: no price for brighter-days
+2026-04-12 10:01:06 | WARNING  | scraper | JSON API 404 for https://shop.beauty-heroes.com/products/brighter-days-red-algae-avocado-biodegradable-eye-masks.json
+2026-04-12 10:01:06 | WARNING  | scraper | [beauty-heroes] Attempt 2: no price for brighter-days
+2026-04-12 10:01:09 | INFO     | scraper | [credo] brighter-days = $32.00
+2026-04-12 10:01:16 | WARNING  | scraper | JSON API 404 for https://www.thedetoxmarket.com/products/brighter-days-red-algae-avocado-biodegradable-eye-mask.json
+2026-04-12 10:01:16 | WARNING  | scraper | [detox-market] Attempt 3: no price for brighter-days
+2026-04-12 10:01:17 | WARNING  | scraper | JSON API 404 for https://shop.beauty-heroes.com/products/brighter-days-red-algae-avocado-biodegradable-eye-masks.json
+2026-04-12 10:01:17 | WARNING  | scraper | [beauty-heroes] Attempt 3: no price for brighter-days
+2026-04-12 10:10:40 | INFO     | scraper | --- Scraping: Jelly Drops™ Hyaluronic Acid Serum ---
+2026-04-12 10:10:41 | INFO     | scraper | [main_site] jelly-drops = $38.00
+2026-04-12 10:10:42 | INFO     | scraper | [detox-market] jelly-drops = $42.00
+2026-04-12 10:10:43 | INFO     | scraper | [beauty-heroes] jelly-drops = $38.00
+2026-04-12 10:10:54 | WARNING  | scraper | [credo] Attempt 1: no price for jelly-drops
+2026-04-12 10:11:08 | WARNING  | scraper | [credo] Attempt 2: no price for jelly-drops
+2026-04-12 10:11:27 | WARNING  | scraper | [credo] Attempt 3: no price for jelly-drops
+2026-04-12 10:11:43 | INFO     | scraper | --- Scraping: SkinHero™ Bio-Retinol Serum ---
+2026-04-12 10:11:44 | INFO     | scraper | [main_site] skin-hero = $40.00
+2026-04-12 10:11:45 | INFO     | scraper | [detox-market] skin-hero = $44.00
+2026-04-12 10:11:46 | INFO     | scraper | [beauty-heroes] skin-hero = $40.00
+2026-04-12 10:11:54 | WARNING  | scraper | [credo] Attempt 1: no price for skin-hero
+2026-04-12 10:12:07 | WARNING  | scraper | [credo] Attempt 2: no price for skin-hero
+2026-04-12 10:12:30 | WARNING  | scraper | [credo] Attempt 3: no price for skin-hero
+2026-04-12 10:12:47 | INFO     | scraper | --- Scraping: Firm Believer™ Neck + Face Cream ---
+2026-04-12 10:12:48 | INFO     | scraper | [main_site] firm-believer = $42.00
+2026-04-12 10:12:49 | INFO     | scraper | [detox-market] firm-believer = $46.00
+2026-04-12 10:12:50 | INFO     | scraper | [beauty-heroes] firm-believer = $42.00
+2026-04-12 10:12:59 | WARNING  | scraper | [credo] Attempt 1: no price for firm-believer
+2026-04-12 10:13:13 | WARNING  | scraper | [credo] Attempt 2: no price for firm-believer
+2026-04-12 10:13:34 | WARNING  | scraper | [credo] Attempt 3: no price for firm-believer
+2026-04-12 10:13:51 | INFO     | scraper | --- Scraping: Purify Aloe + Amino Acid Gel Cleanser ---
+2026-04-12 10:13:54 | INFO     | scraper | [main_site] purify = $24.00
+2026-04-12 10:13:55 | INFO     | scraper | [detox-market] purify = $27.00
+2026-04-12 10:13:56 | INFO     | scraper | [beauty-heroes] purify = $24.00
+2026-04-12 10:14:12 | INFO     | scraper | [credo] purify = $24.00
+2026-04-12 10:14:14 | INFO     | scraper | --- Scraping: Brighter Days™ Biodegradable Eye Masks ---
+2026-04-12 10:14:16 | INFO     | scraper | [main_site] brighter-days = $26.00
+2026-04-12 10:14:18 | INFO     | scraper | [detox-market] brighter-days = $35.00
+2026-04-12 10:14:20 | INFO     | scraper | [beauty-heroes] brighter-days = $32.00
+2026-04-12 10:14:38 | INFO     | scraper | [credo] brighter-days = $32.00
+2026-04-12 17:45:33 | INFO     | scraper | --- Scraping: Jelly Drops™ Hyaluronic Acid Serum ---
+2026-04-12 17:45:35 | INFO     | scraper | [main_site] jelly-drops = $38.00
+2026-04-12 17:45:36 | INFO     | scraper | [detox-market] jelly-drops = $42.00
+2026-04-12 17:45:37 | INFO     | scraper | [beauty-heroes] jelly-drops = $38.00
+2026-04-12 17:45:55 | INFO     | scraper | [credo] jelly-drops = $38.00
+2026-04-12 17:45:58 | INFO     | scraper | --- Scraping: SkinHero™ Bio-Retinol Serum ---
+2026-04-12 17:45:59 | INFO     | scraper | [main_site] skin-hero = $40.00
+2026-04-12 17:46:01 | INFO     | scraper | [detox-market] skin-hero = $44.00
+2026-04-12 17:46:02 | INFO     | scraper | [beauty-heroes] skin-hero = $40.00
+2026-04-12 17:46:18 | INFO     | scraper | [credo] skin-hero = $40.00
+2026-04-12 17:46:20 | INFO     | scraper | --- Scraping: Firm Believer™ Neck + Face Cream ---
+2026-04-12 17:46:22 | INFO     | scraper | [main_site] firm-believer = $42.00
+2026-04-12 17:46:24 | INFO     | scraper | [detox-market] firm-believer = $46.00
+2026-04-12 17:46:25 | INFO     | scraper | [beauty-heroes] firm-believer = $42.00
+2026-04-12 17:46:27 | INFO     | scraper | --- Scraping: Purify Aloe + Amino Acid Gel Cleanser ---
+2026-04-12 17:46:27 | INFO     | scraper | [main_site] purify = $24.00
+2026-04-12 17:46:28 | INFO     | scraper | [detox-market] purify = $27.00
+2026-04-12 17:46:29 | INFO     | scraper | [beauty-heroes] purify = $24.00
+2026-04-12 17:46:43 | INFO     | scraper | [credo] purify = $24.00
+2026-04-12 17:46:45 | INFO     | scraper | --- Scraping: Brighter Days™ Biodegradable Eye Masks ---
+2026-04-12 17:46:45 | INFO     | scraper | [main_site] brighter-days = $26.00
+2026-04-12 17:46:46 | INFO     | scraper | [detox-market] brighter-days = $35.00
+2026-04-12 17:46:47 | INFO     | scraper | [beauty-heroes] brighter-days = $32.00
+2026-04-12 17:47:03 | INFO     | scraper | [credo] brighter-days = $32.00
+2026-04-12 17:48:14 | INFO     | scheduler | Initialising database...
+2026-04-12 17:48:14 | INFO     | database | Database tables created / verified.
+2026-04-12 17:48:14 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-04-12 17:48:14 | INFO     | scheduler | Scheduler started — running every 60 min | Active window: 17:00–02:30 IST
+2026-04-12 17:48:14 | INFO     | scheduler | ============================================================
+2026-04-12 17:48:14 | INFO     | scheduler | Pipeline started at 2026-04-12 17:48:14 IST
+2026-04-12 17:48:15 | INFO     | scraper | --- Scraping: Jelly Drops™ Hyaluronic Acid Serum ---
+2026-04-12 17:48:17 | INFO     | scraper | [main_site] jelly-drops = $38.00
+2026-04-12 17:48:19 | INFO     | scraper | [detox-market] jelly-drops = $42.00
+2026-04-12 17:48:20 | INFO     | scraper | [beauty-heroes] jelly-drops = $38.00
+2026-04-12 17:48:36 | INFO     | scraper | [credo] jelly-drops = $38.00
+2026-04-12 17:48:38 | INFO     | scraper | --- Scraping: SkinHero™ Bio-Retinol Serum ---
+2026-04-12 17:48:40 | INFO     | scraper | [main_site] skin-hero = $40.00
+2026-04-12 17:48:42 | INFO     | scraper | [detox-market] skin-hero = $44.00
+2026-04-12 17:48:44 | INFO     | scraper | [beauty-heroes] skin-hero = $40.00
+2026-04-12 17:49:01 | INFO     | scraper | [credo] skin-hero = $40.00
+2026-04-12 17:49:03 | INFO     | scraper | --- Scraping: Firm Believer™ Neck + Face Cream ---
+2026-04-12 17:49:05 | INFO     | scraper | [main_site] firm-believer = $42.00
+2026-04-12 17:49:06 | INFO     | scraper | [detox-market] firm-believer = $46.00
+2026-04-12 17:49:08 | INFO     | scraper | [beauty-heroes] firm-believer = $42.00
+2026-04-12 17:49:10 | INFO     | scraper | --- Scraping: Purify Aloe + Amino Acid Gel Cleanser ---
+2026-04-12 17:49:11 | INFO     | scraper | [main_site] purify = $24.00
+2026-04-12 17:49:13 | INFO     | scraper | [detox-market] purify = $27.00
+2026-04-12 17:49:14 | INFO     | scraper | [beauty-heroes] purify = $24.00
+2026-04-12 17:49:37 | INFO     | scraper | [credo] purify = $24.00
+2026-04-12 17:49:40 | INFO     | scraper | --- Scraping: Brighter Days™ Biodegradable Eye Masks ---
+2026-04-12 17:49:41 | INFO     | scraper | [main_site] brighter-days = $26.00
+2026-04-12 17:49:41 | INFO     | scraper | [detox-market] brighter-days = $35.00
+2026-04-12 17:49:42 | INFO     | scraper | [beauty-heroes] brighter-days = $32.00
+2026-04-12 17:50:03 | INFO     | scraper | [credo] brighter-days = $32.00
+2026-04-12 17:50:06 | ERROR    | scheduler | Scrape error [credo] firm-believer: No URL configured
+2026-04-12 17:50:06 | INFO     | scheduler | Scraped: 19 | Failed: 1 | Alerts triggered: 0
+2026-04-12 17:50:06 | INFO     | scheduler | Pipeline finished. Alerts sent: 0
+2026-04-12 17:50:06 | INFO     | scheduler | ============================================================
+2026-04-12 17:50:06 | INFO     | apscheduler.scheduler | Added job "Three Ships Price Tracker" to job store "default"
+2026-04-12 17:50:06 | INFO     | apscheduler.scheduler | Scheduler started
+2026-04-14 10:30:26 | INFO     | alerts | Sending test email...
+2026-04-14 10:30:30 | INFO     | alerts | Email sent for purify on test-platform
+2026-04-14 10:30:30 | INFO     | alerts | Test email sent successfully!
+2026-04-14 21:42:48 | INFO     | alerts | Sending test email...
+2026-04-14 21:42:53 | INFO     | alerts | Email sent for purify on test-platform
+2026-04-14 21:42:53 | INFO     | alerts | Test email sent successfully!
